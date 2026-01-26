@@ -1,66 +1,269 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>Privacy Policy - Minhaj Q&A</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <style>
-    body {
+    :root{
+      --bg:#ffffff;
+      --text:#0b1220;
+      --muted:#475569;
+      --card:#f8fafc;
+      --border:#e2e8f0;
+      --accent:#0ea5e9;
+    }
+
+    body{
       font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
       max-width: 900px;
       margin: auto;
-      padding: 20px;
-      line-height: 1.7;
-      color: #111;
+      padding: 22px;
+      line-height: 1.75;
     }
-    h1, h2 {
-      margin-top: 30px;
+
+    header{
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1{
+      margin: 0 0 6px 0;
+      font-size: 32px;
+      letter-spacing: -0.4px;
+    }
+
+    .subtitle{
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .note{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 18px 0 26px;
+    }
+
+    section{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 18px;
+      margin: 14px 0;
+    }
+
+    h2{
+      margin: 0 0 10px 0;
+      font-size: 18px;
+      color: var(--text);
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+
+    .pill{
+      font-size: 12px;
+      font-weight: 700;
+      color: #0369a1;
+      background: rgba(14,165,233,0.12);
+      border: 1px solid rgba(14,165,233,0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .pair{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 18px;
+      align-items: start;
+    }
+
+    .en{
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .ar{
+      direction: rtl;
+      text-align: right;
+      color: var(--text);
+      font-weight: 600;
+      font-family: "Tahoma", "Arial", sans-serif;
+    }
+
+    .muted{
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    ul{
+      margin: 10px 0 0 18px;
+      padding: 0;
+    }
+
+    .ar ul{
+      margin: 10px 18px 0 0;
+    }
+
+    a{
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a:hover{ text-decoration: underline; }
+
+    footer{
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 720px){
+      .pair{ grid-template-columns: 1fr; }
+      h1{ font-size: 26px; }
     }
   </style>
 </head>
+
 <body>
 
-<h1>Privacy Policy</h1>
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Minhaj Q&amp;A • سياسة الخصوصية</p>
+</header>
 
-<p>
-Minhaj Q&amp;A is an educational Islamic questions and answers application.
-Your privacy is important to us.
-</p>
+<div class="note">
+  <div class="pair">
+    <div class="en">
+      Minhaj Q&amp;A is an educational Islamic questions and answers application. Your privacy is important to us.
+      <div class="muted">This page is provided for app store compliance and user clarity.</div>
+    </div>
+    <div class="ar">
+      تطبيق منهاج (Minhaj Q&amp;A) هو تطبيق تعليمي للأسئلة والأجوبة الإسلامية. خصوصيتك مهمة لنا.
+      <div class="muted">هذه الصفحة لتوضيح سياسة الخصوصية والامتثال لمتطلبات المتاجر.</div>
+    </div>
+  </div>
+</div>
 
-<h2>Information Collection</h2>
-<p>
-Minhaj Q&amp;A does not collect, store, or share any personal information.
-The app works without requiring user accounts or personal data.
-</p>
+<section>
+  <h2><span class="pill">1</span> Information Collection • جمع المعلومات</h2>
+  <div class="pair">
+    <div class="en">
+      Minhaj Q&amp;A does not collect, store, or share personal information such as name, email, phone number, precise location, contacts, photos, or payment information. The app does not require user accounts.
+    </div>
+    <div class="ar">
+      تطبيق منهاج لا يجمع أو يخزن أو يشارك أي معلومات شخصية مثل الاسم أو البريد الإلكتروني أو رقم الهاتف أو الموقع الدقيق أو جهات الاتصال أو الصور أو معلومات الدفع. التطبيق لا يتطلب إنشاء حساب.
+    </div>
+  </div>
+</section>
 
-<h2>Data Usage</h2>
-<p>
-All content is accessed locally within the app.
-No user data is transmitted to external servers.
-</p>
+<section>
+  <h2><span class="pill">2</span> Local Data (On-Device Only) • البيانات المحلية (على الجهاز فقط)</h2>
+  <div class="pair">
+    <div class="en">
+      The app may store app preferences and game progress locally on your device (for example: settings, streaks, scores, unlocked items). This data stays on your device and is not sent to us.
+    </div>
+    <div class="ar">
+      قد يقوم التطبيق بحفظ الإعدادات وتقدم اللعب محليًا على جهازك (مثل: الإعدادات، السلاسل اليومية، النتائج، العناصر المفتوحة). هذه البيانات تبقى على جهازك ولا يتم إرسالها إلينا.
+    </div>
+  </div>
+</section>
 
-<h2>Third-Party Services</h2>
-<p>
-This app does not use third-party services such as analytics, advertising, or tracking tools.
-</p>
+<section>
+  <h2><span class="pill">3</span> Data Usage &amp; Sharing • استخدام البيانات ومشاركتها</h2>
+  <div class="pair">
+    <div class="en">
+      We do not transmit user data to external servers. We do not sell or share personal data with anyone.
+    </div>
+    <div class="ar">
+      نحن لا نرسل بيانات المستخدم إلى خوادم خارجية. ولا نقوم ببيع أو مشاركة أي بيانات شخصية مع أي جهة.
+    </div>
+  </div>
+</section>
 
-<h2>Children’s Privacy</h2>
-<p>
-Minhaj Q&amp;A does not knowingly collect any personal information from children under the age of 13.
-</p>
+<section>
+  <h2><span class="pill">4</span> Third-Party Services • خدمات الطرف الثالث</h2>
+  <div class="pair">
+    <div class="en">
+      Minhaj Q&amp;A does not use third-party analytics, advertising, tracking, or SDKs that collect user data.
+    </div>
+    <div class="ar">
+      تطبيق منهاج لا يستخدم خدمات تحليل أو إعلانات أو تتبع أو حِزم (SDKs) من طرف ثالث تقوم بجمع بيانات المستخدم.
+    </div>
+  </div>
+</section>
 
-<h2>Changes to This Privacy Policy</h2>
-<p>
-This Privacy Policy may be updated from time to time.
-Any changes will be reflected on this page.
-</p>
+<section>
+  <h2><span class="pill">5</span> Permissions • الأذونات</h2>
+  <div class="pair">
+    <div class="en">
+      Minhaj Q&amp;A does not request sensitive device permissions (such as location, camera, microphone, contacts, or storage access) unless explicitly required for a feature. If permissions are added in future versions, this policy will be updated.
+      <ul>
+        <li>Example sensitive permissions: Location, Camera, Microphone, Contacts</li>
+      </ul>
+    </div>
+    <div class="ar">
+      تطبيق منهاج لا يطلب أذونات حساسة من الجهاز (مثل الموقع أو الكاميرا أو الميكروفون أو جهات الاتصال أو الوصول للتخزين) إلا إذا كانت مطلوبة بشكل واضح لميزة معينة. إذا تمت إضافة أذونات في نسخ مستقبلية فسيتم تحديث هذه السياسة.
+      <ul>
+        <li>أمثلة على الأذونات الحساسة: الموقع، الكاميرا، الميكروفون، جهات الاتصال</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<h2>Contact</h2>
-<p>
-If you have any questions about this Privacy Policy, you may contact us at:
-<br>
-<strong>tawheed.tech.bh@gmail.com</strong>
-</p>
+<section>
+  <h2><span class="pill">6</span> Children’s Privacy • خصوصية الأطفال</h2>
+  <div class="pair">
+    <div class="en">
+      We do not knowingly collect personal information from anyone, including children under 13. If a parent or guardian believes a child has provided personal information, please contact us and we will address it.
+    </div>
+    <div class="ar">
+      نحن لا نجمع عن علم معلومات شخصية من أي شخص، بما في ذلك الأطفال دون سن 13 عامًا. إذا اعتقد ولي الأمر أن طفلًا قد قدم معلومات شخصية، يرجى التواصل معنا وسنقوم بمعالجة الأمر.
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="pill">7</span> Changes to This Privacy Policy • التعديلات على سياسة الخصوصية</h2>
+  <div class="pair">
+    <div class="en">
+      We may update this Privacy Policy from time to time. Any changes will be reflected on this page.
+    </div>
+    <div class="ar">
+      قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. سيتم عرض أي تغييرات على هذه الصفحة.
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="pill">8</span> Contact • التواصل</h2>
+  <div class="pair">
+    <div class="en">
+      If you have any questions about this Privacy Policy, contact us at:
+      <br /><strong><a href="mailto:tawheed.tech.bh@gmail.com">tawheed.tech.bh@gmail.com</a></strong>
+    </div>
+    <div class="ar">
+      إذا كان لديك أي سؤال حول سياسة الخصوصية، تواصل معنا عبر:
+      <br /><strong><a href="mailto:tawheed.tech.bh@gmail.com">tawheed.tech.bh@gmail.com</a></strong>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="pair">
+    <div class="en">Last updated: <!-- set a date here e.g. 2026-01-26 --></div>
+    <div class="ar">آخر تحديث: <!-- ضع التاريخ هنا مثل 2026-01-26 --></div>
+  </div>
+</footer>
 
 </body>
 </html>
